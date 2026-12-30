@@ -1,0 +1,6 @@
+{
+  "name": "UnduhTube",
+  "description": "Aplikasi web untuk memeriksa informasi dan mengunduh video, audio, serta thumbnail dari YouTube dengan cepat dan rapi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
